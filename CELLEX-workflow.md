@@ -9,6 +9,9 @@ By default, the data will be normalized using "log common transcript count"-norm
 
 If the data input has already been normalized, then run CELLEX with `cellex.ESObject(df=data, annotation=metadata, normalize=False, verbose=True)`.
 
+## ATAC-Seq
+WIP: our experience using ATAC-Seq data with CELLEX.
+
 ## Parsing
 WIP
 
