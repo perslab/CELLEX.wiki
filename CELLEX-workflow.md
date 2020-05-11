@@ -3,7 +3,7 @@ The _default_ workflow for CELLEX. Note that several of these steps can be modif
 ![image](https://user-images.githubusercontent.com/5487016/72679409-256fe780-3aaf-11ea-8c07-d5100a182c16.png)
 
 # Input
-CELLEX accepts (unnormalized) UMI counts as input.  The CELLEX expression specific metrics assume the expression input is positive (or zero), so (batch corrected) expression data containing negative values cannot be used.
+The preferred input to CELLEX is unnormalized expression data (UMI counts or TMP-like values).  The CELLEX expression specific metrics assume the expression input is positive (or zero), so (batch corrected) expression data containing negative values cannot be used.
 
 We are currently beta-testing CELLEX on bulk RNA-seq data.
 
