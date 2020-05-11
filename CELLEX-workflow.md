@@ -14,10 +14,11 @@ WIP: our experience using ATAC-Seq data with CELLEX.
 WIP
 
 # Normalization
-By default, the data will be normalized using "log common transcript count"-normalization. If the data input has already been normalized, then run CELLEX with `cellex.ESObject(data=data, annotation=metadata, normalize=False, verbose=True)`.
+By default, the data will be normalized using "log common transcript count"-normalization. If the data input has already been normalized, then run CELLEX with `ESObject(data=data, annotation=metadata, **normalize=False**, verbose=True)`.
 
-# Filtering
-WIP
+# Gene filtering
+ES metrics are prone to falsely estimating genes with ‘sporadic’ gene expression levels as highly expression specific. By default, these genes are therefore excluded to reduce false-positive ES genes. (Most notably, the EP metric will estimate genes with very low expression appearing in a few number of cells as highly expression specific.) To solve this problem, we use an ANOVA model to estimate the background noise level for each gene, enabling us to distinguish between genes with undetectable sporadic expression levels and genes with confident expression levels. By default, these sporadically expressed genes will be removed before ES metrics are computed. If the data input has already been filtered or you want to disable this step, then run CELLEX with `ESObject(data=data, annotation=metadata, **avova=False**, verbose=True)`.
+
 
 # Compute ES weights
 WIP
