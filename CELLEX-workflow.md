@@ -1,6 +1,7 @@
 # Overview
 The _default_ workflow for CELLEX. Note that several of these steps can be modified in the CELLEX object function calls.
-![image](https://user-images.githubusercontent.com/5487016/72679409-256fe780-3aaf-11ea-8c07-d5100a182c16.png)
+![image](https://user-images.githubusercontent.com/5487016/81580093-44bbb900-93ad-11ea-83d1-212543767561.png)
+
 
 # Input
 The preferred input to CELLEX is unnormalized expression data (UMI counts or TMP-like values).  The CELLEX expression specific metrics assume the expression input is positive (or zero), so (batch corrected) expression data containing negative values cannot be used.
