@@ -1,4 +1,5 @@
-See [Timshel (eLife, 2020)](https://elifesciences.org/articles/55851) for details on CELLEX.
+<div align="center">See <a href="https://elifesciences.org/articles/55851">Timshel (eLife, 2020)</a> for details on the CELLEX method</div>
+
 
 # Overview
 The _default_ workflow for CELLEX. Note that several of these steps can be modified in the CELLEX object function calls.
