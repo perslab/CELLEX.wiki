@@ -7,4 +7,4 @@ Welcome to the CELLEX wiki!
 - **[CELLEX Wiki](https://github.com/perslab/CELLEX/wiki)**: The Wiki offers documentation on how to use CELLEX, as well as some background for selected features and FAQ.
 
 - **Publication**: technical details on the CELLEX method. Publication link: _Genetic mapping of etiologic brain cell types for obesity_ 
-([Timshel eLife, 2020](https://elifesciences.org/articles/55851), Supplementary Appendix)
+([Timshel eLife, 2020](https://elifesciences.org/articles/55851), Appendix)
